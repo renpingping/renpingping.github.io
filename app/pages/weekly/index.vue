@@ -10,7 +10,7 @@ useHead({ title: 'GitHub 周报' })
   <div>
     <header class="mb-8">
       <h1 class="text-3xl font-bold text-zinc-900 dark:text-zinc-100">GitHub 周报</h1>
-      <p class="mt-2 text-sm text-zinc-500">每周五 14:30 自动更新 · GitHub Trending AI 项目 Top10 · GLM-5.3 深度分析</p>
+      <p class="mt-2 text-sm text-zinc-500">每周五 14:30 自动更新 · GitHub Trending AI 项目 Top10 · GLM-5.4 深度分析</p>
     </header>
 
     <div class="grid gap-6 sm:grid-cols-2">
